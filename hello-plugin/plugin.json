@@ -1,0 +1,9 @@
+{
+  "id": "hello-plugin",
+  "name": "Hello Plugin",
+  "description": "Minimal Centfox plugin example",
+  "version": "0.1.0",
+  "author": "Centfox",
+  "pluginApiVersion": "^2.20.0",
+  "defaultLocale": "en"
+}
