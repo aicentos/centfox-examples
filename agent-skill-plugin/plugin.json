@@ -1,0 +1,14 @@
+{
+  "id": "agent-skill-plugin",
+  "name": "Agent Skill Plugin Example",
+  "description": "Plugin that contributes an Agent skill via agent.skillPaths",
+  "version": "0.1.0",
+  "author": "Centfox",
+  "pluginApiVersion": "^2.20.0",
+  "defaultLocale": "en",
+  "agent": {
+    "skillPaths": [
+      "agent/skills/example-skill"
+    ]
+  }
+}

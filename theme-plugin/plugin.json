@@ -1,0 +1,28 @@
+{
+  "id": "theme-plugin",
+  "name": "Theme Plugin Example",
+  "description": "Declarative theme, background and ornament example (no code, no permissions)",
+  "version": "0.1.0",
+  "author": "Centfox",
+  "pluginApiVersion": "^2.20.0",
+  "defaultLocale": "en",
+  "themes": [
+    {
+      "id": "example",
+      "label": "Example",
+      "path": "themes/example.json"
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "example-bg",
+      "label": "Example Background",
+      "image": {
+        "light": "images/bg-light.svg",
+        "dark": "images/bg-dark.svg"
+      },
+      "fit": "cover",
+      "opacity": 0.5
+    }
+  ]
+}

@@ -2,7 +2,21 @@ name: CI
 on:
   push:
     branches: [centfox]
+    paths:
+      - "hello-plugin/**"
+      - "theme-plugin/**"
+      - "agent-skill-plugin/**"
+      - "scripts/**"
+      - "README.md"
+      - ".github/workflows/ci.yml"
   pull_request:
+    paths:
+      - "hello-plugin/**"
+      - "theme-plugin/**"
+      - "agent-skill-plugin/**"
+      - "scripts/**"
+      - "README.md"
+      - ".github/workflows/ci.yml"
 jobs:
   validate:
     runs-on: ubuntu-latest
